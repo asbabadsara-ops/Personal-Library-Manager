@@ -1,0 +1,20 @@
+ali_feautur={"name":"ali", "age":28, "city":"tehran"}
+print(ali_feautur["name"])
+print(ali_feautur["age"])
+print(ali_feautur["city"])
+email=ali_feautur.get("email","نا مشخص")
+print(email)
+email=ali_feautur.get("email")
+print(email)
+animal=["cat","dog","cat","bird","dog","cat","soosk"]
+unique_animal=set(animal)
+print(unique_animal)
+print(len(unique_animal))
+print(f"unique animals is {unique_animal}")
+scores=[.6,0.8,0.9,0.4,0.6,0.85]
+print(len(scores))
+print(min(scores))
+print(max(scores))
+print(sum(scores))
+miangin=(sum(scores)/len(scores))
+print(f"miangineshoon mishe {miangin:1.3f}")
